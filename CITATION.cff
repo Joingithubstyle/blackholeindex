@@ -23,3 +23,15 @@ identifiers:
   - type: other
     value: "SSRN:6555158"
     description: "SSRN Abstract ID"
+preferred-citation:
+  type: report
+  title: "The Black Hole Index: A Structural Lock-In Measurement Framework for Digital Platforms"
+  authors:
+    - family-names: "Savich"
+      given-names: "Ivan"
+      orcid: "https://orcid.org/0009-0003-9542-7022"
+  year: 2026
+  month: 3
+  doi: "10.2139/ssrn.6555158"
+  url: "https://doi.org/10.2139/ssrn.6555158"
+  notes: "SSRN working paper (preprint, not peer-reviewed). Corrigendum 1, 2026-09-13: https://blackholeindex.com/paper-corrigendum-1.md"
