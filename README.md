@@ -57,7 +57,7 @@ The thresholds are heuristic cut-points and the names are labels. Only B = 1 is 
 
 ```
 blackholeindex/
-├── paper/                  # Full working paper (35 pages, 46 references)
+├── paper/                  # Full working paper (46 references)
 ├── data/                   # Platform scores and sector definitions
 ├── model/                  # V3.1 aggregation function (TypeScript)
 ├── validation/             # The n = 14 retention cohort of paper §7.4
