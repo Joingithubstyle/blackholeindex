@@ -33,7 +33,7 @@ status of its withdrawn zone descriptions is declared in a semantic addendum pub
 ## Correction — 2026-12-26
 
 **The association of B with customer retention is withdrawn.** Eleven of the fourteen values of `validation/validation-cohort.csv`
-are not supported by the source named for them. `validation/` says for each what its source gives. No score, formula, constant
+are not confirmed as yearly retention rates. `validation/` says for each how it was checked. No score, formula, constant
 or release changes.
 
 **Corrigendum 2 of the paper** also corrects sentences of the paper that its own appendix or formula contradicts, among them the
@@ -47,7 +47,7 @@ second of its five findings, which is withdrawn. Appendix B stands: all 100 valu
 ## Q3 2026
 - Released 2026-07-05; 184 platforms across 18 sectors; 37 indicator changes on 34 platforms
 - Ecosystem parent-group data added (12 groups, 37 platforms)
-- Validation status corrected: preliminary Spearman ρ = 0.79 vs annual retention (n = 14); inter-rater ICC pending
+- Validation status corrected: preliminary Spearman ρ = 0.79 vs annual retention (n = 14); inter-rater ICC pending (the correlation was withdrawn on 2026-12-26, see above)
 - Placeholder validation cohort replaced with the published n = 14 retention cohort (see validation/)
 
 ## Q2 2026
