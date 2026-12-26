@@ -36,10 +36,10 @@ Scores are aggregated via a CES (Constant Elasticity of Substitution) function w
 
 Figures below are those of the Q4-2026 release; the live values are computed on the [validation page](https://blackholeindex.com/validation).
 
-- **Retention association (concurrent, not predictive).** On the paper's n = 14 cohort, Spearman ρ = 0.79 (two-sided p ≈ 0.001). Four of the fourteen values are not measured annual retention rates (three are characterisations, one is a framework share), and a fifth is the renewal rate of an object the index does not score (Amazon Prime, set against the Amazon ecosystem row). Without the four: n = 10, ρ = 0.74 (p = 0.015); without the fifth as well: n = 9, ρ = 0.74 (p = 0.024). The association is concurrent, author-selected, and does not distinguish the full formula from its escape half alone (ρ = 0.87) or from portability alone (ρ = 0.87). No incremental or predictive validity has been demonstrated. Details: [blackholeindex.com/validation](https://blackholeindex.com/validation), Corrigendum 1 items 10–16.
+- **External check that B measures lock-in: none yet.** The association of B with customer retention that stood here until 2026-12-26 (Spearman ρ = 0.79 on the paper's fourteen platforms) is withdrawn: eleven of the fourteen values are not supported by the source named for them. The fourteen values, and what each source gives, are in [Corrigendum 2](https://blackholeindex.com/paper-corrigendum-2.md) and in `validation/`.
 - **Inter-rater reliability: not measured.** All scores come from a single evaluator. An independent multi-rater study is pre-registered — cohort of 22 systems drawn by lot and frozen on 2026-08-22, statistical plan frozen on 2026-09-06 (digests in the public research record) — and recruitment of raters is deferred by decision. No independent human ratings exist.
 - **Evidence behind standing scores.** Per-parameter citations and rationales are not published for the 184-platform release. Six evidence-first determinations of standing scores (Slack, Ethereum, BYD, Johnson & Johnson, Cursor, Coinbase) all returned INDETERMINATE, because the record does not state which product, comparator, user or dates a score refers to ([Methodology §07](https://blackholeindex.com/methodology)).
-- **Corrections.** Statements in the March 2026 paper that later measurement contradicted are listed with corrected wording in [Corrigendum 1](https://blackholeindex.com/paper-corrigendum-1.md) (2026-09-13). The paper itself is not re-issued.
+- **Corrections.** Statements in the March 2026 paper that later measurement contradicted are listed with corrected wording in [Corrigendum 1](https://blackholeindex.com/paper-corrigendum-1.md) (2026-09-13) and [Corrigendum 2](https://blackholeindex.com/paper-corrigendum-2.md) (2026-12-26). The paper itself is not re-issued.
 
 ## Zone Classification
 
@@ -60,7 +60,7 @@ blackholeindex/
 ├── paper/                  # Full working paper (46 references)
 ├── data/                   # Platform scores and sector definitions
 ├── model/                  # V3.1 aggregation function (TypeScript)
-├── validation/             # The n = 14 retention cohort of paper §7.4
+├── validation/             # The fourteen retention values of paper §7.4, withdrawn as an external check
 ├── methodology/            # Parameter rubrics and aggregation specification
 ├── CITATION.cff            # Machine-readable citation
 ├── CHANGELOG.md            # Version history
@@ -75,7 +75,7 @@ All tools are available at [blackholeindex.com](https://blackholeindex.com):
 - **[Rankings](https://blackholeindex.com/rankings)** — All 184 platforms ranked by sector
 - **[Compare](https://blackholeindex.com/compare)** — Overlay up to 4 platforms on the same radar
 - **[Methodology](https://blackholeindex.com/methodology)** — Full specification with KaTeX equations
-- **[Validation](https://blackholeindex.com/validation)** — A preliminary, concurrent association with documented retention, with the cohort's defects stated
+- **[Validation](https://blackholeindex.com/validation)** — What has been tested and what has not; no external check that B measures lock-in exists yet
 - **[Paper](https://blackholeindex.com/paper)** — Paginated reader with fullscreen mode
 
 ## Citation
@@ -91,7 +91,7 @@ All tools are available at [blackholeindex.com](https://blackholeindex.com):
   type         = {Working Paper},
   doi          = {10.2139/ssrn.6555158},
   url          = {https://doi.org/10.2139/ssrn.6555158},
-  note         = {SSRN Abstract ID 6555158. Corrigendum 1 (2026-09-13): https://blackholeindex.com/paper-corrigendum-1.md}
+  note         = {SSRN Abstract ID 6555158. Corrigendum 1 (2026-09-13): https://blackholeindex.com/paper-corrigendum-1.md. Corrigendum 2 (2026-12-26): https://blackholeindex.com/paper-corrigendum-2.md}
 }
 ```
 

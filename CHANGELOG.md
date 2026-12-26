@@ -30,18 +30,30 @@ status of its withdrawn zone descriptions is declared in a semantic addendum pub
   table carries labels only; CaptureBase is defined.
 - `validation/README.md`, `data/README.md`, `CITATION.cff`: as above.
 
+## Correction — 2026-12-26
+
+**The association of B with customer retention is withdrawn.** Eleven of the fourteen values of `validation/validation-cohort.csv`
+are not supported by the source named for them. `validation/` says for each what its source gives. No score, formula, constant
+or release changes.
+
+**Corrigendum 2 of the paper** also corrects sentences of the paper that its own appendix or formula contradicts, among them the
+second of its five findings, which is withdrawn. Appendix B stands: all 100 values reproduce from the formula.
+
 # Changelog
 
 ## Q4 2026 (Current)
 - Released 2026-09-15; 184 platforms across 18 sectors; no parameter value changed from Q3 2026
 
 ## Q3 2026
-- Universe expanded to 184 platforms across 18 sectors; 34 platforms re-scored
+- Released 2026-07-05; 184 platforms across 18 sectors; 37 indicator changes on 34 platforms
 - Ecosystem parent-group data added (12 groups, 37 platforms)
 - Validation status corrected: preliminary Spearman ρ = 0.79 vs annual retention (n = 14); inter-rater ICC pending
 - Placeholder validation cohort replaced with the published n = 14 retention cohort (see validation/)
 
-## V3.1 — Q1 2026
+## Q2 2026
+- Released 2026-06-04; universe expanded to 184 platforms across 18 sectors (84 added, 6 new sectors); 10 indicator changes on 8 platforms (this entry was missing, and the expansion stood under Q3 2026)
+
+## V3.1 — in use by 25 March 2026
 - Org-depth multiplier introduced
 - Momentum normalised
 - ε-floor formalised at 0.1

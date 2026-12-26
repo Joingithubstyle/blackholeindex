@@ -1,15 +1,15 @@
-name,sector,b_index_v31,annual_retention_pct,source
-"Synopsys/Cadence (EDA Duopoly)",infra,13.50,99.0,"Industry reports"
-"TSMC",tech,12.28,99.0,"TSMC annual report"
-"Visa",fintech,8.82,99.9,"Visa 10-K filing"
-"Amazon",tech,8.40,95.0,"CIRP consumer survey"
-"NVIDIA (CUDA)",tech,8.29,98.0,"CUDA developer survey"
-"Bloomberg Terminal",banks,7.21,96.0,"Bloomberg LP reports"
-"SWIFT",banks,6.78,99.9,"SWIFT annual review"
-"Nubank",fintech,5.21,94.0,"Nubank earnings"
-"Salesforce",saas,4.76,92.0,"Salesforce 10-K"
-"Apple",tech,4.60,89.0,"Antenna churn data"
-"Spotify",gaming,2.31,96.5,"Spotify earnings"
-"Netflix",gaming,1.00,78.0,"Antenna churn data"
-"Zoom",saas,0.90,92.0,"Zoom earnings"
-"Disney+",gaming,0.71,61.0,"Antenna churn data"
+name,sector,b_index_v31,annual_retention_pct,source,what_the_source_gives,how_it_was_read,result_2026_12_25
+Synopsys/Cadence (EDA Duopoly),infra,13.50,99.0,Industry reports,"Recorded as structural, a characterisation of the market; no rate was recorded.",Record,not supported
+TSMC,tech,12.28,99.0,TSMC annual report,No rate was found. The annual reports describe a customer survey.,Quoted,not supported
+Visa,fintech,8.82,99.9,Visa 10-K filing,"No rate was found. The only attrition figure in the annual report for fiscal 2025, which contains the 10-K, is that of employees.",Opened,not supported
+Amazon,tech,8.40,95.0,CIRP consumer survey,Recorded as renewals of Amazon Prime. The index scores the Amazon ecosystem and has no row for Prime.,Record,not supported
+NVIDIA (CUDA),tech,8.29,98.0,CUDA developer survey,"Recorded as a share of AI frameworks, about 92 per cent, and stored as 98.",Record,not supported
+Bloomberg Terminal,banks,7.21,96.0,Bloomberg LP reports,A private company; no published rate was found.,Web search,not supported
+SWIFT,banks,6.78,99.9,SWIFT annual review,Recorded as zero voluntary exits since 1973 and coded as a rate; no measured rate was recorded.,Record,not supported
+Nubank,fintech,5.21,94.0,Nubank earnings,"The Form 20-F for 2025 gives net churn of 0.1 per cent a month, about 99 per cent retained over a year.",Quoted,not supported
+Salesforce,saas,4.76,92.0,Salesforce 10-K,"Attrition of approximately eight per cent of contract value over twelve months, at 31 January 2026.",Opened,stands
+Apple,tech,4.60,89.0,Antenna churn data,"The figure is from CIRP, May 2025: iPhone owners who bought another iPhone when they upgraded. It is not a yearly rate.",Opened,not supported
+Spotify,gaming,2.31,96.5,Spotify earnings,"No figure was found. The Form 20-F for 2025 mentions churn twice and the report for the second quarter of 2026 once, each time without a number.",Opened,not supported
+Netflix,gaming,1.00,78.0,Antenna churn data,"An estimate for the United States: 2.0 per cent a month in May 2025, about 78.5 per cent over a year.",Opened,"stands as an estimate: one month of a third party, taken over twelve"
+Zoom,saas,0.90,92.0,Zoom earnings,"For the quarter to 31 October 2025: churn of 2.7 per cent a month among online customers, about 72 per cent retained over a year, and net expansion of 98 per cent among enterprise customers.",Opened,not supported
+Disney+,gaming,0.71,61.0,Antenna churn data,"An estimate for the United States: 4 per cent a month in August 2025, about 61 per cent over a year; 8 per cent in September.",Opened: press reports of the estimate,"stands as an estimate: one month of a third party, taken over twelve"
