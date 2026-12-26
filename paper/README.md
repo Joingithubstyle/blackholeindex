@@ -1,7 +1,10 @@
 # The paper, and its corrections
 
-`bhi-structural-lock-in.md` is the text of the working paper of March 2026 (SSRN 6555158). It is kept as it was and is not
-re-issued.
+`bhi-structural-lock-in.md` is this project's text of the working paper of March 2026 (SSRN 6555158), with all 100 rows of
+Appendix B; the file at SSRN prints 96 of them. The paper is not re-issued. The same text stands at
+https://blackholeindex.com/paper.md with a note under the date and with the passage of section 3.4 on the lower bound of the
+feedback term corrected on 22 August 2026. Section D of corrigendum 2 names the places in which that text differs from the file
+at SSRN; the line numbers of corrigendum 2 are those of that text.
 
 Sentences of it that later work contradicted are listed in two corrigenda:
 

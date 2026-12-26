@@ -15,7 +15,7 @@ B = Capture / Escape. B > 1 indicates that computed Capture exceeds computed Esc
 
 The Black Hole Index is a single dimensionless quantity intended to measure the structural lock-in of a digital platform — the degree to which a user, organisation, or counterparty cannot leave a system without proportional cost. It is a proposed instrument: every published score comes from a single evaluator, and no independent reliability or predictive validation has been completed (see [Status of the evidence](#status-of-the-evidence)).
 
-The instrument scores each platform on **eleven independently-anchored parameters** across three dimensions:
+The instrument scores each platform on **eleven separately anchored parameters** across three dimensions:
 
 | Dimension | Parameters | Measures |
 |-----------|-----------|----------|
