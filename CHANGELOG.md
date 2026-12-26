@@ -39,6 +39,39 @@ or release changes.
 **Corrigendum 2 of the paper** also corrects sentences of the paper that its own appendix or formula contradicts, among them the
 second of its five findings, which is withdrawn. Appendix B stands: all 100 values reproduce from the formula.
 
+## Portability, and amendment 1 to the steering test — 2026-12-26
+
+The entry of the public record of the same day (https://blackholeindex.com/research-snapshots.txt), in full:
+
+Portability is the export of data and state (paper, Appendix A). Some texts of this project counted other things under it,
+among them rules on steering and interoperability. /methodology now says what counts. Dated notes stand beside the documents
+concerned; the documents are not changed.
+
+The score changed seven times in the releases of 2026. None of the recorded reasons names the export of data or state. The
+seven changes are read again in the next quarterly release and may change. After that a new change needs evidence about an
+export.
+
+Amendment 1 to the test of the steering prediction is published beside the test at /steering-test. It says whose data counts,
+how a step is counted, what shows a change and how each outcome is named. It replaces the end of the window: nine months
+after the core of the requirement comes into force, not the third release of this project. A second reading of the scores
+does not move the starting point of the test. The verdict follows from the test and the amendment.
+
+The entry of 8 September 2026 11:34 UTC says that the outcome will distinguish the index from a simple sum. It will not: the
+observed change is computed with the index itself. That part of the test is withdrawn.
+
+On the test: no outcome data existed and no result had been observed when this amendment was made. "Outcome" means the effect
+of a steering requirement in the United Kingdom. The page of the case at the CMA was read on 2026-12-26 21:17 UTC; it
+announces no decision on steering. https://www.gov.uk/cma-cases/apples-mobile-platform
+
+No score, formula or sent document changes today.
+
+Copies of the two files in this repository, byte for byte as served by the site:
+
+- `steering-test/steering-test-amendment-1.md`, sha256 `3d1e28610057c65f52a14e9bd42187979a01b5fa8b6f3562dfb6a90f03cbec0c`
+- `steering-test/steering-test-2026-09-08.md`, sha256 `d38ca73b884acc3e78004cd384e6675f0ab82d057a6b725afa999ca1075195fb` (the test, frozen 8 September 2026)
+
+`methodology/METHODOLOGY.md` carries the paragraph of https://blackholeindex.com/methodology on what Portability means.
+
 # Changelog
 
 ## Q4 2026 (Current)

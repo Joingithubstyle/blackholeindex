@@ -66,6 +66,15 @@ year-over-year; ∂B/∂t positive" — which would make an input of B a functio
 record that scores are assigned against Appendix A (rubric version 1.0), so no score, formula or constant
 changes; only this file's description of the rubric is corrected.
 
+**Portability means one thing: whether data and state can be exported.** Added 26 December 2026. A link, an
+offer, a payment route or a relationship with customers is neither. Some texts of this project counted other
+things under it: the documents sent to the UK Competition and Markets Authority in April and July 2026, the
+filing in Japan of August 2026, and the reasons recorded for all seven changes of this score in 2026. The
+seven changes are read again in the next quarterly release and may change. After that a new change needs
+evidence about an export, and the record will name whose data is meant, who receives it and what became
+possible. Whether a developer's code counts as state, as in the row of Solana, is not yet decided. No score
+changes today.
+
 **Momentum, operationally.** `t` is an independent input scored on Appendix A's ladder: capability
 improvement measured against competitors at the middle rungs (3 trailing, 5 market pace, 7 faster than
 competitors), with absolute end rungs (0: no meaningful improvement in 12+ months; 10: paradigm-shifting

@@ -62,6 +62,7 @@ blackholeindex/
 ├── model/                  # V3.1 aggregation function (TypeScript)
 ├── validation/             # The fourteen retention values of paper §7.4, withdrawn as an external check
 ├── methodology/            # Parameter rubrics and aggregation specification
+├── steering-test/          # The test of the steering prediction, frozen 8 September 2026, and its amendment 1
 ├── CITATION.cff            # Machine-readable citation
 ├── CHANGELOG.md            # Version history
 └── LICENSE                 # CC-BY 4.0
